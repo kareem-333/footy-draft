@@ -1,0 +1,492 @@
+{
+  "tournaments": [
+    {
+      "year": 1998,
+      "r16_teams": [
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "France",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Netherlands",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Croatia",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Italy",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Argentina",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Germany",
+          "roster_status": "populated"
+        },
+        {
+          "country": "England",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Denmark",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Nigeria",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Romania",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Norway",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Mexico",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Paraguay",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Chile",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Yugoslavia",
+          "roster_status": "pending_research"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "r16_teams": [
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Germany",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Turkey",
+          "roster_status": "populated"
+        },
+        {
+          "country": "South Korea",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Spain",
+          "roster_status": "populated"
+        },
+        {
+          "country": "England",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Senegal",
+          "roster_status": "populated"
+        },
+        {
+          "country": "USA",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Japan",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Mexico",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Ireland",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Sweden",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Denmark",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Belgium",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Italy",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Paraguay",
+          "roster_status": "pending_research"
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "r16_teams": [
+        {
+          "country": "Italy",
+          "roster_status": "populated"
+        },
+        {
+          "country": "France",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Germany",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Portugal",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Argentina",
+          "roster_status": "populated"
+        },
+        {
+          "country": "England",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Spain",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Netherlands",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Ukraine",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Ghana",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Australia",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Switzerland",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Mexico",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Ecuador",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Sweden",
+          "roster_status": "populated"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "r16_teams": [
+        {
+          "country": "Netherlands",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Spain",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Germany",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Uruguay",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Argentina",
+          "roster_status": "populated"
+        },
+        {
+          "country": "England",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Ghana",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Paraguay",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Japan",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Chile",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Portugal",
+          "roster_status": "populated"
+        },
+        {
+          "country": "USA",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Mexico",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "South Korea",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Slovakia",
+          "roster_status": "pending_research"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "r16_teams": [
+        {
+          "country": "Germany",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Argentina",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Netherlands",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Colombia",
+          "roster_status": "populated"
+        },
+        {
+          "country": "France",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Belgium",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Costa Rica",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Chile",
+          "roster_status": "populated"
+        },
+        {
+          "country": "USA",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Mexico",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Switzerland",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Greece",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Algeria",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Nigeria",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Uruguay",
+          "roster_status": "populated"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "r16_teams": [
+        {
+          "country": "France",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Croatia",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Belgium",
+          "roster_status": "populated"
+        },
+        {
+          "country": "England",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Argentina",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Uruguay",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Portugal",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Spain",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Russia",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Mexico",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Japan",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Sweden",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Switzerland",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Colombia",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Denmark",
+          "roster_status": "populated"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "r16_teams": [
+        {
+          "country": "Argentina",
+          "roster_status": "populated"
+        },
+        {
+          "country": "France",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Croatia",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Morocco",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Brazil",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Netherlands",
+          "roster_status": "populated"
+        },
+        {
+          "country": "England",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Portugal",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Spain",
+          "roster_status": "populated"
+        },
+        {
+          "country": "USA",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Japan",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "South Korea",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Australia",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Poland",
+          "roster_status": "populated"
+        },
+        {
+          "country": "Senegal",
+          "roster_status": "pending_research"
+        },
+        {
+          "country": "Switzerland",
+          "roster_status": "pending_research"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "populated": 80,
+    "total": 112,
+    "pending": 32
+  }
+}

@@ -1,0 +1,140 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 16px;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 440px;
+}
+
+.roundBadge {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 14px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--accent-gold);
+  text-align: center;
+}
+
+.sub {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: -16px;
+  text-align: center;
+}
+
+.wheels {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.wheelDivider {
+  font-size: 24px;
+  color: var(--text-muted);
+  padding-top: 24px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  border: 1px solid;
+  transition: opacity 0.15s, background 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btnPrimary {
+  background: var(--accent-gold);
+  color: #0d0f14;
+  border-color: var(--accent-gold);
+  font-size: 18px;
+  padding: 16px;
+}
+
+.btnPrimary:not(:disabled):hover {
+  opacity: 0.9;
+}
+
+.btnSecondary {
+  background: transparent;
+  color: var(--accent-amber);
+  border-color: var(--accent-amber);
+}
+
+.btnSecondary:not(:disabled):hover {
+  background: rgba(230, 126, 34, 0.1);
+}
+
+.btnCta {
+  background: var(--accent-green);
+  color: #0d0f14;
+  border-color: var(--accent-green);
+}
+
+.btnCta:not(:disabled):hover {
+  opacity: 0.9;
+}
+
+.squadPreview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+}
+
+.squadFlag {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.squadYear {
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+.squadCount {
+  color: var(--text-muted);
+  font-size: 12px;
+}

@@ -1,0 +1,68 @@
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 140px;
+  text-align: center;
+}
+
+.stub {
+  opacity: 0.5;
+}
+
+.icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.typeLabel {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.playerName {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+.meta {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.score {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent-gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.fitBadge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.fitBadge[data-fit='primary']   { background: rgba(46,204,113,0.15); color: var(--accent-green); }
+.fitBadge[data-fit='secondary'] { background: rgba(230,126,34,0.15); color: var(--accent-amber); }
+.fitBadge[data-fit='novelty']   { background: rgba(231,76,60,0.15);  color: var(--accent-red); }
+.fitBadge[data-fit='forced']    { background: rgba(122,132,153,0.15); color: var(--text-muted); }
+
+.stubNote {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+}

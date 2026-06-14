@@ -1,0 +1,6928 @@
+{
+  "squads": [
+    {
+      "year": 2010,
+      "country": "Netherlands",
+      "players": [
+        {
+          "name": "Maarten Stekelenburg",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Gregory van der Wiel",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Joris Mathijsen",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "John Heitinga",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Giovanni van Bronckhorst",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Mark van Bommel",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Nigel de Jong",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Wesley Sneijder",
+          "rating": 89,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Arjen Robben",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Robin van Persie",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Dirk Kuyt",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Spain",
+      "players": [
+        {
+          "name": "Iker Casillas",
+          "rating": 89,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Sergio Ramos",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gerard Pique",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Carles Puyol",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Joan Capdevila",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Sergio Busquets",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Xabi Alonso",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Xavi",
+          "rating": 90,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Andres Iniesta",
+          "rating": 90,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Pedro",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "David Villa",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Germany",
+      "players": [
+        {
+          "name": "Manuel Neuer",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Philipp Lahm",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Arne Friedrich",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Per Mertesacker",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jerome Boateng",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Bastian Schweinsteiger",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Sami Khedira",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Mesut Ozil",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Thomas Muller",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lukas Podolski",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Miroslav Klose",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Uruguay",
+      "players": [
+        {
+          "name": "Fernando Muslera",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Maximiliano Pereira",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Diego Lugano",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Diego Godin",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jorge Fucile",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Walter Gargano",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Diego Perez",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Alvaro Pereira",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Nicolas Lodeiro",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Diego Forlan",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Luis Suarez",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Italy",
+      "players": [
+        {
+          "name": "Gianluigi Buffon",
+          "rating": 90,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Gianluca Zambrotta",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Fabio Cannavaro",
+          "rating": 89,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Marco Materazzi",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fabio Grosso",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gennaro Gattuso",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Andrea Pirlo",
+          "rating": 88,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Mauro Camoranesi",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Simone Perrotta",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Francesco Totti",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Luca Toni",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "France",
+      "players": [
+        {
+          "name": "Fabien Barthez",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Willy Sagnol",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Lilian Thuram",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "William Gallas",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Eric Abidal",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Claude Makelele",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Patrick Vieira",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Zinedine Zidane",
+          "rating": 91,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Franck Ribery",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Thierry Henry",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Sidney Govou",
+          "rating": 75,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Germany",
+      "players": [
+        {
+          "name": "Jens Lehmann",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Philipp Lahm",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Per Mertesacker",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Christoph Metzelder",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Arne Friedrich",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Michael Ballack",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Bernd Schneider",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Torsten Frings",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Bastian Schweinsteiger",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Miroslav Klose",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Lukas Podolski",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Portugal",
+      "players": [
+        {
+          "name": "Ricardo",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Miguel",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Ricardo Carvalho",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fernando Meira",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Nuno Valente",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Costinha",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Maniche",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Deco",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Luis Figo",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Pauleta",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Argentina",
+      "players": [
+        {
+          "name": "Emiliano Martinez",
+          "rating": 84,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Nahuel Molina",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Cristian Romero",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Nicolas Otamendi",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Nicolas Tagliafico",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Rodrigo De Paul",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Enzo Fernandez",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Alexis Mac Allister",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Angel Di Maria",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lionel Messi",
+          "rating": 93,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Julian Alvarez",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "France",
+      "players": [
+        {
+          "name": "Hugo Lloris",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Jules Kounde",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Raphael Varane",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Dayot Upamecano",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Theo Hernandez",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Aurelien Tchouameni",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Adrien Rabiot",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Antoine Griezmann",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ousmane Dembele",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Kylian Mbappe",
+          "rating": 91,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Olivier Giroud",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": [],
+          "novelty": "GK"
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Croatia",
+      "players": [
+        {
+          "name": "Dominik Livakovic",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Josip Juranovic",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Dejan Lovren",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Josko Gvardiol",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Borna Sosa",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcelo Brozovic",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Luka Modric",
+          "rating": 88,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Mateo Kovacic",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Ivan Perisic",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Andrej Kramaric",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Bruno Petkovic",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Morocco",
+      "players": [
+        {
+          "name": "Yassine Bounou",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Achraf Hakimi",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Romain Saiss",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Nayef Aguerd",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Noussair Mazraoui",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Sofyan Amrabat",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Azzedine Ounahi",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Selim Amallah",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Hakim Ziyech",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Sofiane Boufal",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Youssef En-Nesyri",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "France",
+      "players": [
+        {
+          "name": "Hugo Lloris",
+          "rating": 84,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Benjamin Pavard",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Raphael Varane",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Samuel Umtiti",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Lucas Hernandez",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "N'Golo Kante",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Paul Pogba",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Antoine Griezmann",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Kylian Mbappe",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Olivier Giroud",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [],
+          "novelty": "GK"
+        },
+        {
+          "name": "Blaise Matuidi",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Croatia",
+      "players": [
+        {
+          "name": "Danijel Subasic",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Sime Vrsaljko",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Dejan Lovren",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Domagoj Vida",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ivan Strinic",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcelo Brozovic",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Luka Modric",
+          "rating": 90,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Ivan Rakitic",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Ante Rebic",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Ivan Perisic",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Mario Mandzukic",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Belgium",
+      "players": [
+        {
+          "name": "Thibaut Courtois",
+          "rating": 88,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Thomas Meunier",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jan Vertonghen",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Toby Alderweireld",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Vincent Kompany",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Axel Witsel",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "rating": 91,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Eden Hazard",
+          "rating": 90,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Mousa Dembele",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Romelu Lukaku",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Dries Mertens",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "England",
+      "players": [
+        {
+          "name": "Jordan Pickford",
+          "rating": 80,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Kieran Trippier",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Harry Maguire",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "John Stones",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Kyle Walker",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jordan Henderson",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Dele Alli",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jesse Lingard",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Raheem Sterling",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Harry Kane",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Ashley Young",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Cláudio Taffarel",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Cafu",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Júnior Baiano",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Aldair",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Roberto Carlos",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Dunga",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "César Sampaio",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Leonardo",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Rivaldo",
+          "rating": 89,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ronaldo",
+          "rating": 92,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Bebeto",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "France",
+      "players": [
+        {
+          "name": "Fabien Barthez",
+          "rating": 84,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Lilian Thuram",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Laurent Blanc",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcel Desailly",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Bixente Lizarazu",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Didier Deschamps",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Emmanuel Petit",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Christian Karembeu",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Zinedine Zidane",
+          "rating": 91,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Youri Djorkaeff",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Stéphane Guivarc'h",
+          "rating": 74,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "Netherlands",
+      "players": [
+        {
+          "name": "Edwin van der Sar",
+          "rating": 84,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Michael Reiziger",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Frank de Boer",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jaap Stam",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Arthur Numan",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Edgar Davids",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Phillip Cocu",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ronald de Boer",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Boudewijn Zenden",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Dennis Bergkamp",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Patrick Kluivert",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "Croatia",
+      "players": [
+        {
+          "name": "Dražen Ladić",
+          "rating": 77,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Dario Šimić",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Igor Štimac",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Slaven Bilić",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Robert Jarni",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Aljoša Asanović",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Robert Prosinečki",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Zvonimir Boban",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Mario Stanić",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Davor Šuker",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Goran Vlaović",
+          "rating": 76,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "Italy",
+      "players": [
+        {
+          "name": "Gianluca Pagliuca",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Giuseppe Bergomi",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fabio Cannavaro",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Paolo Maldini",
+          "rating": 89,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Alessandro Costacurta",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Dino Baggio",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Luigi Di Biagio",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Demetrio Albertini",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Gianluca Pessotto",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Roberto Baggio",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Christian Vieri",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "Argentina",
+      "players": [
+        {
+          "name": "Carlos Roa",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Nelson Vivas",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Roberto Ayala",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "José Chamot",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Javier Zanetti",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Matías Almeyda",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Diego Simeone",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Juan Sebastián Verón",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ariel Ortega",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Gabriel Batistuta",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Claudio López",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "Germany",
+      "players": [
+        {
+          "name": "Andreas Köpke",
+          "rating": 80,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Lothar Matthäus",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Christian Wörns",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jürgen Kohler",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Thomas Helmer",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Dietmar Hamann",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Thomas Häßler",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jens Jeremies",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Andreas Möller",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jürgen Klinsmann",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Oliver Bierhoff",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 1998,
+      "country": "England",
+      "players": [
+        {
+          "name": "David Seaman",
+          "rating": 84,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Gary Neville",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Tony Adams",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Sol Campbell",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Graeme Le Saux",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Darren Anderton",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Paul Ince",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "David Beckham",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Paul Scholes",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Alan Shearer",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Michael Owen",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Marcos",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Cafu",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lúcio",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Edmílson",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Roque Júnior",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Roberto Carlos",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gilberto Silva",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kléberson",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Ronaldinho",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Rivaldo",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Ronaldo",
+          "rating": 92,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Germany",
+      "players": [
+        {
+          "name": "Oliver Kahn",
+          "rating": 89,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Torsten Frings",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Thomas Linke",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Carsten Ramelow",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Christoph Metzelder",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Dietmar Hamann",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Bernd Schneider",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Marco Bode",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Michael Ballack",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Miroslav Klose",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Oliver Neuville",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Turkey",
+      "players": [
+        {
+          "name": "Rüştü Reçber",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Fatih Akyel",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Bülent Korkmaz",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Alpay Özalan",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ergün Penbe",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Tugay Kerimoğlu",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Emre Belözoğlu",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Yıldıray Baştürk",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ümit Davala",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Hasan Şaş",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Hakan Şükür",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "South Korea",
+      "players": [
+        {
+          "name": "Lee Woon-jae",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Choi Jin-cheul",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Hong Myung-bo",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Kim Tae-young",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Lee Young-pyo",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Song Chong-gug",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Yoo Sang-chul",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kim Nam-il",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Park Ji-sung",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Lee Chun-soo",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Hwang Sun-hong",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Spain",
+      "players": [
+        {
+          "name": "Iker Casillas",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Carles Puyol",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fernando Hierro",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Miguel Ángel Nadal",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Juanfran",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Iván Helguera",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Rubén Baraja",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Juan Carlos Valerón",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Javier de Pedro",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Raúl",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Fernando Morientes",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Germany",
+      "players": [
+        {
+          "name": "Manuel Neuer",
+          "rating": 90,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Philipp Lahm",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jérôme Boateng",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Mats Hummels",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Benedikt Höwedes",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Sami Khedira",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Bastian Schweinsteiger",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Toni Kroos",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Mesut Özil",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Thomas Müller",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Miroslav Klose",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "winner",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Argentina",
+      "players": [
+        {
+          "name": "Sergio Romero",
+          "rating": 80,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Pablo Zabaleta",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Ezequiel Garay",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Martín Demichelis",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Marcos Rojo",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Javier Mascherano",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Lucas Biglia",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Enzo Pérez",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Ángel Di María",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lionel Messi",
+          "rating": 93,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gonzalo Higuaín",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "final",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Netherlands",
+      "players": [
+        {
+          "name": "Jasper Cillessen",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Stefan de Vrij",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ron Vlaar",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Bruno Martins Indi",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Daley Blind",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Daryl Janmaat",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jonathan de Guzmán",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Nigel de Jong",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Wesley Sneijder",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Arjen Robben",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Robin van Persie",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Júlio César",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Maicon",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Thiago Silva",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "David Luiz",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcelo",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Luiz Gustavo",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Fernandinho",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Oscar",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Hulk",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Neymar",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Fred",
+          "rating": 76,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "SF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Colombia",
+      "players": [
+        {
+          "name": "David Ospina",
+          "rating": 80,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Camilo Zúñiga",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Cristián Zapata",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Mario Yepes",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Pablo Armero",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Carlos Sánchez",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Abel Aguilar",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Juan Cuadrado",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "James Rodríguez",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Víctor Ibarbo",
+          "rating": 75,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jackson Martínez",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "France",
+      "players": [
+        {
+          "name": "Hugo Lloris",
+          "rating": 84,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Mathieu Debuchy",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Raphaël Varane",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Mamadou Sakho",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Patrice Evra",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Yohan Cabaye",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Paul Pogba",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Blaise Matuidi",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Mathieu Valbuena",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Karim Benzema",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Antoine Griezmann",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Belgium",
+      "players": [
+        {
+          "name": "Thibaut Courtois",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Toby Alderweireld",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Vincent Kompany",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Thomas Vermaelen",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jan Vertonghen",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Axel Witsel",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Marouane Fellaini",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Eden Hazard",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Dries Mertens",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Divock Origi",
+          "rating": 75,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Dida",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Cafu",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lúcio",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Juan",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Roberto Carlos",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Emerson",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Zé Roberto",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kaká",
+          "rating": 88,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ronaldinho",
+          "rating": 90,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ronaldo",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Adriano",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Argentina",
+      "players": [
+        {
+          "name": "Roberto Abbondanzieri",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Juan Pablo Sorín",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Roberto Ayala",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Gabriel Heinze",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Fabricio Coloccini",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Javier Mascherano",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Esteban Cambiasso",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Juan Román Riquelme",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Maxi Rodríguez",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Javier Saviola",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Hernán Crespo",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "England",
+      "players": [
+        {
+          "name": "Paul Robinson",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Gary Neville",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Rio Ferdinand",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "John Terry",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ashley Cole",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "David Beckham",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Frank Lampard",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Steven Gerrard",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Joe Cole",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Wayne Rooney",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Peter Crouch",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Spain",
+      "players": [
+        {
+          "name": "Iker Casillas",
+          "rating": 87,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Michel Salgado",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Carles Puyol",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Pablo",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Mariano Pernía",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcos Senna",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Xavi",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Xabi Alonso",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "David Villa",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Fernando Torres",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Raúl",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Netherlands",
+      "players": [
+        {
+          "name": "Edwin van der Sar",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Khalid Boulahrouz",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "André Ooijer",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Joris Mathijsen",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Giovanni van Bronckhorst",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Phillip Cocu",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Mark van Bommel",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Wesley Sneijder",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Arjen Robben",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Ruud van Nistelrooy",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Dirk Kuyt",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Júlio César",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Maicon",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lúcio",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Juan",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Michel Bastos",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gilberto Silva",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Felipe Melo",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Elano",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Kaká",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Robinho",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Luís Fabiano",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Argentina",
+      "players": [
+        {
+          "name": "Sergio Romero",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Nicolás Otamendi",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Martín Demichelis",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Nicolás Burdisso",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Gabriel Heinze",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Javier Mascherano",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Maxi Rodríguez",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ángel Di María",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lionel Messi",
+          "rating": 90,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Carlos Tévez",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gonzalo Higuaín",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "England",
+      "players": [
+        {
+          "name": "David James",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Glen Johnson",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "John Terry",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Matthew Upson",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ashley Cole",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "James Milner",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Frank Lampard",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Steven Gerrard",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Gareth Barry",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Wayne Rooney",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Jermain Defoe",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Ghana",
+      "players": [
+        {
+          "name": "Richard Kingson",
+          "rating": 77,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "John Pantsil",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "John Mensah",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jonathan Mensah",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Hans Sarpei",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Anthony Annan",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kevin-Prince Boateng",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Kwadwo Asamoah",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Sulley Muntari",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "André Ayew",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Asamoah Gyan",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Portugal",
+      "players": [
+        {
+          "name": "Eduardo",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Ricardo Costa",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Bruno Alves",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ricardo Carvalho",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fábio Coentrão",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Pepe",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Tiago",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Pedro Mendes",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Raul Meireles",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Simão",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Alisson",
+          "rating": 86,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Fagner",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Thiago Silva",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Miranda",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Marcelo",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Casemiro",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Paulinho",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Philippe Coutinho",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Willian",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Neymar",
+          "rating": 90,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gabriel Jesus",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Argentina",
+      "players": [
+        {
+          "name": "Franco Armani",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Gabriel Mercado",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Nicolás Otamendi",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Marcos Rojo",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Nicolás Tagliafico",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Javier Mascherano",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Éver Banega",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Enzo Pérez",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Ángel Di María",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lionel Messi",
+          "rating": 92,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gonzalo Higuaín",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Uruguay",
+      "players": [
+        {
+          "name": "Fernando Muslera",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Martín Cáceres",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "José Giménez",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Diego Godín",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Diego Laxalt",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Nahitan Nández",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Rodrigo Bentancur",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Matías Vecino",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Lucas Torreira",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Edinson Cavani",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Luis Suárez",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Portugal",
+      "players": [
+        {
+          "name": "Rui Patrício",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Cédric Soares",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Pepe",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "José Fonte",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Raphaël Guerreiro",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "William Carvalho",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "João Mário",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Bernardo Silva",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "João Moutinho",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Gonçalo Guedes",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "rating": 91,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Spain",
+      "players": [
+        {
+          "name": "David de Gea",
+          "rating": 88,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Dani Carvajal",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gerard Piqué",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Sergio Ramos",
+          "rating": 87,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Nacho",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Sergio Busquets",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Koke",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Andrés Iniesta",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "David Silva",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Isco",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Diego Costa",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Brazil",
+      "players": [
+        {
+          "name": "Alisson",
+          "rating": 89,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Danilo",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marquinhos",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Thiago Silva",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Éder Militão",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Casemiro",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Lucas Paquetá",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Neymar",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Raphinha",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Vinícius Júnior",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Richarlison",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Netherlands",
+      "players": [
+        {
+          "name": "Andries Noppert",
+          "rating": 76,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Denzel Dumfries",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jurriën Timber",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Virgil van Dijk",
+          "rating": 89,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Nathan Aké",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Daley Blind",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Frenkie de Jong",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Marten de Roon",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Steven Berghuis",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Cody Gakpo",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Memphis Depay",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "England",
+      "players": [
+        {
+          "name": "Jordan Pickford",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Kyle Walker",
+          "rating": 82,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "John Stones",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Harry Maguire",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Luke Shaw",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Declan Rice",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Jude Bellingham",
+          "rating": 84,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jordan Henderson",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Bukayo Saka",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Harry Kane",
+          "rating": 89,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Phil Foden",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Portugal",
+      "players": [
+        {
+          "name": "Diogo Costa",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Diogo Dalot",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Pepe",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Rúben Dias",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Raphaël Guerreiro",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "William Carvalho",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Bernardo Silva",
+          "rating": 87,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Bruno Fernandes",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "João Félix",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Cristiano Ronaldo",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Rafael Leão",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Spain",
+      "players": [
+        {
+          "name": "Unai Simón",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "César Azpilicueta",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Rodri",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Aymeric Laporte",
+          "rating": 84,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jordi Alba",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Sergio Busquets",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Gavi",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Pedri",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ferran Torres",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Álvaro Morata",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Dani Olmo",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "England",
+      "players": [
+        {
+          "name": "David Seaman",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Danny Mills",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Rio Ferdinand",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Sol Campbell",
+          "rating": 83,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ashley Cole",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "David Beckham",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Nicky Butt",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Paul Scholes",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Trevor Sinclair",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Michael Owen",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Emile Heskey",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Italy",
+      "players": [
+        {
+          "name": "Gianluigi Buffon",
+          "rating": 88,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Christian Panucci",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Alessandro Nesta",
+          "rating": 86,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fabio Cannavaro",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Paolo Maldini",
+          "rating": 87,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gennaro Gattuso",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Damiano Tommasi",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Demetrio Albertini",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Francesco Totti",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Christian Vieri",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Alessandro Del Piero",
+          "rating": 85,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Senegal",
+      "players": [
+        {
+          "name": "Tony Sylva",
+          "rating": 77,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Omar Daf",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lamine Diatta",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Pape Malick Diop",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ferdinand Coly",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Aliou Cissé",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Salif Diao",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Pape Bouba Diop",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Khalilou Fadiga",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "El Hadji Diouf",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Henri Camara",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Ireland",
+      "players": [
+        {
+          "name": "Shay Given",
+          "rating": 80,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Steve Finnan",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gary Breen",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Steve Staunton",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ian Harte",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Matt Holland",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Mark Kinsella",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Kevin Kilbane",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Damien Duff",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Robbie Keane",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Niall Quinn",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2002,
+      "country": "Sweden",
+      "players": [
+        {
+          "name": "Magnus Hedman",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Olof Mellberg",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Johan Mjällby",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Andreas Jakobsson",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Teddy Lucic",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Niclas Alexandersson",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Tobias Linderoth",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Anders Svensson",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Magnus Svensson",
+          "rating": 74,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Henrik Larsson",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Marcus Allbäck",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Australia",
+      "players": [
+        {
+          "name": "Mark Schwarzer",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Lucas Neill",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Craig Moore",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Scott Chipperfield",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Brett Emerton",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Jason Culina",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Vince Grella",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Tim Cahill",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Marco Bresciano",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Harry Kewell",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Mark Viduka",
+          "rating": 82,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Sweden",
+      "players": [
+        {
+          "name": "Andreas Isaksson",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Niclas Alexandersson",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Olof Mellberg",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Teddy Lucic",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Erik Edman",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Christian Wilhelmsson",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Tobias Linderoth",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kim Källström",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Fredrik Ljungberg",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Henrik Larsson",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Marcus Allbäck",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2006,
+      "country": "Ukraine",
+      "players": [
+        {
+          "name": "Oleksandr Shovkovskyi",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Andriy Nesmachnyi",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Vladyslav Vashchuk",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Andriy Rusol",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Anatoliy Tymoshchuk",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Andriy Husin",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Oleh Husiev",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Maksym Kalynychenko",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Ruslan Rotan",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Andriy Shevchenko",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Andriy Voronin",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "USA",
+      "players": [
+        {
+          "name": "Tim Howard",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Steve Cherundolo",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jay DeMerit",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Oguchi Onyewu",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Carlos Bocanegra",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Landon Donovan",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Michael Bradley",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Ricardo Clark",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Clint Dempsey",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jozy Altidore",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Robbie Findley",
+          "rating": 73,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Chile",
+      "players": [
+        {
+          "name": "Claudio Bravo",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Mauricio Isla",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gary Medel",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Waldo Ponce",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Gonzalo Jara",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Arturo Vidal",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Carlos Carmona",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Rodrigo Millar",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jean Beausejour",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Alexis Sánchez",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Humberto Suazo",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "Japan",
+      "players": [
+        {
+          "name": "Eiji Kawashima",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Yuichi Komano",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcus Tulio Tanaka",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Yuji Nakazawa",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Yuto Nagatomo",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Makoto Hasebe",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Yasuhito Endo",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Yuki Abe",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Daisuke Matsui",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Keisuke Honda",
+          "rating": 81,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Shinji Okazaki",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2010,
+      "country": "South Korea",
+      "players": [
+        {
+          "name": "Jung Sung-ryong",
+          "rating": 77,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Cha Du-ri",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Lee Jung-soo",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Cho Yong-hyung",
+          "rating": 74,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Lee Young-pyo",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Ki Sung-yueng",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Kim Jung-woo",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Park Ji-sung",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Lee Chung-yong",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Park Chu-young",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Yeom Ki-hun",
+          "rating": 74,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Chile",
+      "players": [
+        {
+          "name": "Claudio Bravo",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Mauricio Isla",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Gary Medel",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Gonzalo Jara",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Eugenio Mena",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Marcelo Díaz",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Charles Aránguiz",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Arturo Vidal",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Jean Beausejour",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Alexis Sánchez",
+          "rating": 86,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Eduardo Vargas",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "USA",
+      "players": [
+        {
+          "name": "Tim Howard",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Fabian Johnson",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Geoff Cameron",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Matt Besler",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "DaMarcus Beasley",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jermaine Jones",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Michael Bradley",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Alejandro Bedoya",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Graham Zusi",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Clint Dempsey",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Jozy Altidore",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Mexico",
+      "players": [
+        {
+          "name": "Guillermo Ochoa",
+          "rating": 82,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Paul Aguilar",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Rafael Márquez",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Francisco Rodríguez",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Héctor Moreno",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Miguel Layún",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "José Juan Vázquez",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Héctor Herrera",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Andrés Guardado",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Giovani dos Santos",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Oribe Peralta",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Uruguay",
+      "players": [
+        {
+          "name": "Fernando Muslera",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Maxi Pereira",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Diego Godín",
+          "rating": 85,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "José Giménez",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Álvaro Pereira",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Egidio Arévalo Ríos",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Cristian Rodríguez",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Nicolás Lodeiro",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Álvaro González",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Edinson Cavani",
+          "rating": 87,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Luis Suárez",
+          "rating": 88,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Costa Rica",
+      "players": [
+        {
+          "name": "Keylor Navas",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Cristian Gamboa",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Giancarlo González",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Óscar Duarte",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Michael Umaña",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Júnior Díaz",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Celso Borges",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Yeltsin Tejeda",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Christian Bolaños",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Bryan Ruiz",
+          "rating": 80,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Joel Campbell",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2014,
+      "country": "Switzerland",
+      "players": [
+        {
+          "name": "Diego Benaglio",
+          "rating": 80,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Stephan Lichtsteiner",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Johan Djourou",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Fabian Schär",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ricardo Rodríguez",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Valon Behrami",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Gökhan Inler",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Granit Xhaka",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Xherdan Shaqiri",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Blerim Dzemaili",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Josip Drmić",
+          "rating": 76,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Colombia",
+      "players": [
+        {
+          "name": "David Ospina",
+          "rating": 81,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Santiago Arias",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Davinson Sánchez",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Yerry Mina",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Johan Mojica",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Carlos Sánchez",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Wilmar Barrios",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Juan Cuadrado",
+          "rating": 82,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "James Rodríguez",
+          "rating": 85,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Juan Quintero",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Radamel Falcao",
+          "rating": 83,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Sweden",
+      "players": [
+        {
+          "name": "Robin Olsen",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Mikael Lustig",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Victor Lindelöf",
+          "rating": 80,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Andreas Granqvist",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Ludwig Augustinsson",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Viktor Claesson",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Albin Ekdal",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Sebastian Larsson",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Emil Forsberg",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Marcus Berg",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Ola Toivonen",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "QF",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Japan",
+      "players": [
+        {
+          "name": "Eiji Kawashima",
+          "rating": 78,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Hiroki Sakai",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Maya Yoshida",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Gen Shoji",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Yuto Nagatomo",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Makoto Hasebe",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Gaku Shibasaki",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Genki Haraguchi",
+          "rating": 77,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Shinji Kagawa",
+          "rating": 80,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Takashi Inui",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Yuya Osako",
+          "rating": 78,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2018,
+      "country": "Denmark",
+      "players": [
+        {
+          "name": "Kasper Schmeichel",
+          "rating": 83,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Henrik Dalsgaard",
+          "rating": 75,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Simon Kjær",
+          "rating": 81,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Andreas Christensen",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jens Stryger Larsen",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Thomas Delaney",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "William Kvist",
+          "rating": 75,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Christian Eriksen",
+          "rating": 86,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Pione Sisto",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Martin Braithwaite",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Nicolai Jørgensen",
+          "rating": 77,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "USA",
+      "players": [
+        {
+          "name": "Matt Turner",
+          "rating": 79,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Sergiño Dest",
+          "rating": 79,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Walker Zimmerman",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Tim Ream",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Antonee Robinson",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Tyler Adams",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Weston McKennie",
+          "rating": 81,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Yunus Musah",
+          "rating": 79,
+          "primary": "MID",
+          "secondary": []
+        },
+        {
+          "name": "Christian Pulisic",
+          "rating": 84,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Timothy Weah",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Haji Wright",
+          "rating": 75,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    },
+    {
+      "year": 2022,
+      "country": "Poland",
+      "players": [
+        {
+          "name": "Wojciech Szczęsny",
+          "rating": 85,
+          "primary": "GK",
+          "secondary": []
+        },
+        {
+          "name": "Matty Cash",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Kamil Glik",
+          "rating": 77,
+          "primary": "DEF",
+          "secondary": []
+        },
+        {
+          "name": "Jakub Kiwior",
+          "rating": 78,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Bartosz Bereszyński",
+          "rating": 76,
+          "primary": "DEF",
+          "secondary": [
+            "MID"
+          ]
+        },
+        {
+          "name": "Krystian Bielik",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Grzegorz Krychowiak",
+          "rating": 78,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Piotr Zieliński",
+          "rating": 83,
+          "primary": "MID",
+          "secondary": [
+            "FWD"
+          ]
+        },
+        {
+          "name": "Przemysław Frankowski",
+          "rating": 76,
+          "primary": "MID",
+          "secondary": [
+            "DEF"
+          ]
+        },
+        {
+          "name": "Robert Lewandowski",
+          "rating": 90,
+          "primary": "FWD",
+          "secondary": []
+        },
+        {
+          "name": "Arkadiusz Milik",
+          "rating": 79,
+          "primary": "FWD",
+          "secondary": []
+        }
+      ],
+      "stage_reached": "R16",
+      "roster_status": "draft_from_memory"
+    }
+  ]
+}
